@@ -1,0 +1,10 @@
+{
+  "paper_date_window": [2013,2024],
+  "paper_funnel_reported": [3284,1136,60],
+  "default_candidate_count": 60,
+  "minimum_network_link": 2,
+  "synthetic_seed": 42,
+  "screening_requires_human_verified": ["peer_reviewed","full_text","relevant"],
+  "candidate_ranking": "known citations descending then record_id; manual review still required",
+  "forecast": "optional log1p-count regression, two complete-year holdout; extension only"
+}

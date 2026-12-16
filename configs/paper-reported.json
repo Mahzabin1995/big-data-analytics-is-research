@@ -1,0 +1,17 @@
+{
+  "status":"Transcribed paper-reported aggregates, not companion results",
+  "doi":"10.37547/tajet/Volume07Issue08-16",
+  "selection":{"initial":3284,"bibliometric":1136,"qualitative":60},
+  "year_counts_reported":{"2013":46,"2023":212},
+  "cagr_percent_reported_2013_2024":17.8,
+  "cagr_percent_recomputed_2013_2023":16.5085515071,
+  "themes_percent":{"data_driven_decisions":32.6,"predictive_analytics":28.4,"real_time_is":15.2,"other":23.8},
+  "sectors_percent":{"healthcare":24.7,"finance":21.1,"retail":14.3,"manufacturing":10.2,"logistics":9.8,"government_public":7.6,"other":12.3},
+  "methods_percent":{"machine_learning":33.5,"traditional_statistics":21.3,"hybrid":18.9,"case_study":12.4,"simulation":8.6,"experimental":5.3},
+  "empirical_data_sources_percent":{"secondary":54.2,"proprietary":31.7,"real_time":9.4,"synthetic":4.7},
+  "journals_percent":{"Information Systems Frontiers":6.9,"Journal of Big Data":6.4,"Decision Support Systems":5.2,"MIS Quarterly":4.7,"Information & Management":4.3},
+  "collaboration_percent":{"multi_institution":41.8,"cross_country":17.6},
+  "countries_percent":{"US":26.2,"CN":18.4,"UK":11.5,"DE":6.9,"IN":6.1},
+  "tools_percent":{"Python":34.2,"R":29.6,"MATLAB":10.7,"cloud_services":17.5},
+  "keyword_counts_reported":{"explainable_ai_2013_2017":3,"explainable_ai_2018_2023":49,"federated_learning_since_2022":26}
+}

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the underlying paper; the software is a newly prepared AI-assisted companion."
+title: "Big Data Analytics in Information Systems: Offline Bibliometric Research Companion"
+type: software
+authors:
+  - name: "AI-assisted research companion preparation"
+version: 0.1.0
+preferred-citation:
+  type: article
+  title: "Big Data Analytics in Information Systems Research: Current Landscape and Future Prospects Focus: Data science, cloud platforms, real-time analytics in IS"
+  authors:
+    - given-names: "Yeasin"
+      family-names: "Arafat"
+    - given-names: "Dhiraj Kumar"
+      family-names: "Akula"
+    - given-names: "Yaseen Shareef"
+      family-names: "Mohammed"
+    - given-names: "Gazi Mohammad Moinul"
+      family-names: "Haque"
+    - given-names: "Mahzabin Binte"
+      family-names: "Rahman"
+    - given-names: "Asif"
+      family-names: "Syed"
+  journal: "The American Journal of Engineering and Technology"
+  year: 2025
+  volume: 7
+  issue: 8
+  start: 177
+  end: 201
+  doi: "10.37547/tajet/Volume07Issue08-16"
